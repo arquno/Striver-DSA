@@ -1,11 +1,12 @@
 #include<bits/stdc++.h>
+
 using namespace std ; 
 
-int main () {
-  pair<int, int> p = {5,8} ;
+int main() {
+  pair<int , int > p = {3,2} ;
 
-  cout << p.first << "\n" ;
-  cout << p.second ;
+  cout << p.second << endl ;
+  cout << p.first ;
 
-  return 0 ;
+  return 0;
 }
